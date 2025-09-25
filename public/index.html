@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homestay DE76A Inn</title>
+  <!-- favicon -->
+    <link rel="icon" type="image/png" href="img/favicon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#FDFBF7] text-[#1F1A13] font-sans">
+
+  <!-- Navbar -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-colors duration-500">
+    <nav class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <div class="flex items-center space-x-3">
+        <img src="img/logo.png" alt="Logo DE76A" class="w-10 h-10">
+        <h1 class="text-xl font-bold text-[#D9A441]">DE76A Inn</h1>
+      </div>
+      <div class="space-x-6 text-white text-sm font-medium">
+        <a href="#tentang" class="hover:text-[#D9A441]">Tentang</a>
+        <a href="#destinasi" class="hover:text-[#D9A441]">Destinasi</a>
+        <a href="#lokasi" class="hover:text-[#D9A441]">Lokasi</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative w-full h-screen flex items-center justify-center bg-black overflow-hidden">
+    <!-- Background Slideshow -->
+    <div class="absolute inset-0 z-0 overflow-hidden">
+      <div class="slideshow flex w-full h-full transition-transform duration-1000">
+        <img src="img/gunung-rinjani2.jpg" class="w-full h-full object-cover flex-shrink-0">
+        <img src="img/MANDILKA-direktoripariwisata.id_.webp" class="w-full h-full object-cover flex-shrink-0">
+        <img src="img/Pantai-Senggigi.jpg" class="w-full h-full object-cover flex-shrink-0">
+      </div>
+      <div class="absolute inset-0 bg-black/50"></div>
+    </div>
+
+    <!-- Logo -->
+    <div class="z-10 text-center px-4">
+      <img src="img/logo.png" alt="Logo" class="mx-auto w-40 md:w-56 drop-shadow-lg">
+      <h1 class="text-white text-3xl md:text-5xl font-bold mt-6 tracking-wide">Selamat Datang</h1>
+      <p class="text-gray-200 mt-3 max-w-xl mx-auto leading-relaxed">Nikmati pengalaman menginap hangat dengan nuansa Lombok yang autentik.</p>
+    </div>
+  </section>
+
+  <!-- Tentang Homestay -->
+  <section id="tentang" class="max-w-4xl mx-auto py-20 px-6 text-center">
+    <h3 class="text-3xl font-semibold mb-6 text-[#8C3B2E]">Tentang Kami</h3>
+    <p class="leading-relaxed text-gray-700 text-lg">
+      Homestay DE76A Inn menyuguhkan nuansa hangat Lombok dengan desain tradisional namun tetap nyaman. 
+      Berlokasi strategis dekat destinasi wisata populer, cocok untuk wisatawan lokal maupun mancanegara.
+    </p>
+  </section>
+
+  <!-- Destinasi Wisata -->
+  <section id="destinasi" class="bg-[#FAF3E0] py-20 px-6">
+    <h3 class="text-3xl font-semibold text-center mb-12 text-[#8C3B2E]">Destinasi Wisata Terdekat</h3>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-white rounded-xl shadow hover:shadow-xl hover:scale-105 transition transform overflow-hidden">
+        <img src="img/jembatan.webp" alt="Pantai Tanjung Aan" class="w-full h-48 object-cover">
+        <div class="p-5">
+          <h4 class="text-lg font-semibold text-[#D9A441]">Golden Melon</h4>
+          <p class="text-sm mt-2 text-gray-600 leading-relaxed">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse, dicta! Maiores iste at impedit repellat totam esse sunt saepe aut tenetur porro facilis, id cupiditate provident, eius necessitatibus nesciunt rerum.</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow hover:shadow-xl hover:scale-105 transition transform overflow-hidden">
+        <img src="img/golden.webp" alt="Bukit Merese" class="w-full h-48 object-cover">
+        <div class="p-5">
+          <h4 class="text-lg font-semibold text-[#D9A441]">Jembatan Gantung</h4>
+          <p class="text-sm mt-2 text-gray-600 leading-relaxed">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit facere ducimus nostrum aliquid, dolores unde sunt, debitis odio provident ea nulla amet modi maiores quibusdam! Illum dolorem ex et at!</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow hover:shadow-xl hover:scale-105 transition transform overflow-hidden">
+        <img src="img/mangrove.webp" alt="Pantai Selong Belanak" class="w-full h-48 object-cover">
+        <div class="p-5">
+          <h4 class="text-lg font-semibold text-[#D9A441]">Wisata Mangrove</h4>
+          <p class="text-sm mt-2 text-gray-600 leading-relaxed">Pantai tenang & luas, ideal untuk snorkeling & santai.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lokasi -->
+  <section id="lokasi" class="py-20 px-6">
+    <h3 class="text-3xl font-semibold text-center mb-10 text-[#8C3B2E]">Lokasi Kami</h3>
+    <div class="max-w-5xl mx-auto shadow-lg rounded-xl overflow-hidden">
+      <div class="relative w-full" style="padding-bottom: 56.25%;">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3944.046862775273!2d116.10791327456857!3d-8.687093688474329!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dcdbd300a92f1e5%3A0xbd48e94d9593e461!2sHomestay%20De%2076!5e0!3m2!1sid!2sid!4v1758689620636!5m2!1sid!2sid" 
+          class="absolute inset-0 w-full h-full"
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#5A2D1E] text-[#FDEBD3] text-center py-6 text-sm">
+    <p>© 2025 DE76A Inn | Lombok Barat</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="slider.js"></script>
+  <script>
+    // Navbar scroll effect
+    window.addEventListener("scroll", () => {
+      const navbar = document.getElementById("navbar");
+      if (window.scrollY > 50) {
+        navbar.classList.add("bg-[#8C3B2E]", "shadow");
+      } else {
+        navbar.classList.remove("bg-[#8C3B2E]", "shadow");
+      }
+    });
+  </script>
+</body>
+</html>
